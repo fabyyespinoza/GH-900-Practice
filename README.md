@@ -1,2 +1,12 @@
-# GH-900-Practice
-My GitHub Foundations practice
+## About this repository
+
+This repository is for practicing GitHub.
+
+## What I am learning
+
+- Git
+- GitHub
+- Repositories
+- Branches
+- Commits
+- Pull Requests
